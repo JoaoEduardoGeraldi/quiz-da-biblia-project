@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #5b86e5, #36d1dc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quiz-container {
+  background-color: white;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #444;
+  margin-bottom: 15px;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.mode-btn {
+  background-color: #36d1dc;
+  color: white;
+  border: none;
+  padding: 12px;
+  margin: 8px;
+  width: 80%;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.mode-btn:hover {
+  background-color: #5b86e5;
+}
+
+.answer-btn {
+  background-color: #eee;
+  border: none;
+  color: #333;
+  padding: 12px;
+  margin: 8px 0;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.answer-btn:hover {
+  background-color: #d0e3ff;
+}
+
+#next-btn {
+  background-color: #36d1dc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  display: none;
+}
+
+#next-btn:hover {
+  background-color: #5b86e5;
+}
+
+/* Efeitos visuais */
+.correct {
+  background-color: #9aeabc !important;
+  animation: pulse 0.6s ease;
+}
+
+.incorrect {
+  background-color: #ff9393 !important;
+  animation: shake 0.5s ease;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 rgba(0, 255, 0, 0.7); }
+  50% { transform: scale(1.05); box-shadow: 0 0 15px rgba(0, 255, 0, 0.7); }
+  100% { transform: scale(1); box-shadow: 0 0 0 rgba(0, 255, 0, 0); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  50% { transform: translateX(6px); }
+  75% { transform: translateX(-6px); }
+}
+
+.fade {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hidden {
+  display: none;
+}
+
+/* Responsividade para celular */
+@media (max-width: 400px) {
+  .quiz-container {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .mode-btn {
+    width: 100%;
+    margin: 5px 0;
+  }
+  .logo {
+  width: 100px;
+  height: 100px;
+  background-image: url("icon-192.png");
+  background-size: cover;
+}
+
+}
